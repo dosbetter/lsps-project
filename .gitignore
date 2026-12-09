@@ -1,0 +1,27 @@
+# Build output
+bin/
+obj/
+dist/
+node_modules/
+
+# Local data and uploads
+App_Data/
+*.mdf
+*.ldf
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Secrets and local environment
+.env
+.env.*
+appsettings.Local.json
+
+# Archived packages (not source code)
+*.tgz
